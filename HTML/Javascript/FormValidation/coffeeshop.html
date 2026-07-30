@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Online Coffee Order System</title>
+</head>
+
+<body bgcolor="lightyellow">
+
+<center>
+    <h2>☕ COFFEE CORNER</h2>
+    <p>Click a drink to order</p>
+
+    <h3>Cappuccino</h3>
+    <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=500"
+         width="300"
+         onclick="orderDrink('Cappuccino',180)">
+    <br><br>
+
+    <input type="button"
+           value="Order Cappuccino"
+           onclick="orderDrink('Cappuccino',180)">
+
+    <p>Price: ₹180</p>
+    <p>Rating: ⭐⭐⭐⭐⭐</p>
+
+    <hr>
+
+    <h3>Cold Coffee</h3>
+    <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=500"
+         width="300"
+         onclick="orderDrink('Cold Coffee',150)">
+    <br><br>
+
+    <input type="button"
+           value="Order Cold Coffee"
+           onclick="orderDrink('Cold Coffee',150)">
+
+    <p>Price: ₹150</p>
+    <p>Rating: ⭐⭐⭐⭐⭐</p>
+
+    <hr>
+
+    <h3>Latte</h3>
+    <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=500"
+         width="300"
+         onclick="orderDrink('Latte',200)">
+    <br><br>
+
+    <input type="button"
+           value="Order Latte"
+           onclick="orderDrink('Latte',200)">
+
+    <p>Price: ₹200</p>
+    <p>Rating: ⭐⭐⭐⭐⭐</p>
+
+    <p style="background-color:brown;color:white;padding:10px;">
+        ☕ Thank You for Visiting Coffee Corner!
+    </p>
+
+</center>
+
+<script>
+
+function orderDrink(item, price)
+{
+    alert("Welcome to Coffee Corner!");
+
+    if(confirm("Do you want to order " + item + "?"))
+    {
+        var address = prompt("Enter your Delivery Address:");
+
+        if(address != "")
+        {
+            alert("Your order has been placed!\n\n" +
+                  "Drink: " + item +
+                  "\nPrice: ₹" + price +
+                  "\nDelivery Address: " + address);
+        }
+    }
+    else
+    {
+        alert("Order Cancelled!");
+    }
+
+}
+
+</script>
+
+</body>
+</html>
