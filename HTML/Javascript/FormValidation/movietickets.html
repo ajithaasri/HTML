@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Movie Ticket Booking</title>
+</head>
+
+<body bgcolor="black" text="white">
+
+<center>
+
+<h1 style="color:gold;">🎬 CINEMA WORLD</h1>
+<p>Select your favorite movie</p>
+
+<table border="1" cellpadding="15" bgcolor="gray">
+
+<tr>
+
+<td align="center">
+<h3>Avengers</h3>
+
+<img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=300"
+width="220">
+
+<br><br>
+
+<p>Ticket Price: ₹250</p>
+<p>Rating: ⭐⭐⭐⭐⭐</p>
+
+<input type="button"
+value="Book Now"
+onclick="bookTicket('Avengers',250)">
+</td>
+
+<td align="center">
+<h3>Avatar</h3>
+
+<img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?w=300"
+width="220">
+
+<br><br>
+
+<p>Ticket Price: ₹300</p>
+<p>Rating: ⭐⭐⭐⭐☆</p>
+
+<input type="button"
+value="Book Now"
+onclick="bookTicket('Avatar',300)">
+</td>
+
+</tr>
+
+</table>
+
+<br>
+
+<p style="background:gold;color:black;padding:10px;">
+Enjoy Your Movie!
+</p>
+
+</center>
+
+<script>
+
+function bookTicket(movie, price)
+{
+    alert("Welcome to Cinema World!");
+
+    if(confirm("Do you want to book tickets for " + movie + "?"))
+    {
+        var seats = prompt("Enter Number of Tickets:");
+
+        if(seats != "" && seats != null)
+        {
+            var total = price * seats;
+
+            alert("Booking Successful!\n\nMovie: " + movie +
+            "\nTickets: " + seats +
+            "\nTotal Amount: ₹" + total);
+        }
+    }
+    else
+    {
+        alert("Booking Cancelled!");
+    }
+}
+
+</script>
+
+</body>
+</html>
